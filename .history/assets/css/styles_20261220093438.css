@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family:
+    DM Sans,
+    sans-serif,
+    system-ui;
+  cursor: default;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/* Header */
+.navbar {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-between;
+  align-items: center;
+}
+.header__email {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.header__email span {
+  font-weight: 500;
+  font-size: 22px;
+  text-decoration: underline;
+}
+.header__list {
+  display: flex;
+  gap: 43px;
+}
+.header__item a {
+  font-weight: 400;
+  font-size: 18px;
+  color: #51586a;
+}

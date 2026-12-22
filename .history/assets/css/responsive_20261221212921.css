@@ -1,0 +1,12 @@
+/* Desktop */
+@media (min-width: 992px) {
+}
+/* Tablet and Mobile */
+@media (max-width: 991.92px) {
+}
+/* Tablet */
+@media (max-width: 991.92px) and (min-width: 576px) {
+}
+/* Mobile */
+@media (max-width: 991.92px) and (min-width: 576px) {
+}

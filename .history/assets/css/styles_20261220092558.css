@@ -1,0 +1,8 @@
+* {
+  box-sizing: border-box;
+}
+/* Header */
+.navbar {
+  display: grid;
+  grid-template-columns: repeat(3, margin-left: auto; margin-right: auto;);
+}

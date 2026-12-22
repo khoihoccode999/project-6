@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family:
+    DM Sans,
+    sans-serif,
+    system-ui;
+  cursor: default;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgb(255, 255, 255);
+}
+.navbar {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-between;
+  align-items: center;
+}
+.header__email {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.header__email span {
+  font-weight: 500;
+  font-size: 22px;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+.header__img {
+  max-width: 100px;
+  width: 100%;
+}
+.header__list {
+  display: flex;
+  gap: 43px;
+}
+.header__item a {
+  font-size: 18px;
+  color: #51586a;
+  white-space: nowrap;
+}
+/* ------ Hero ------ */
+.hero .container {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+}
+.hero__image {
+  position: relative;
+}
+.hero__image::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 80px;
+  left: 0;
+  z-index: 5;
+  width: 836px;
+  height: 618px;
+  background: url(../img/hero__2.png);
+  border-radius: 90px;
+}
+.hero__img {
+  position: relative;
+  z-index: 1;
+  max-width: 514px;
+  width: 100%;
+}

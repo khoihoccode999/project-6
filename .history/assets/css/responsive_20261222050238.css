@@ -1,0 +1,33 @@
+/* Desktop */
+@media (min-width: 992px) {
+  .hide-on-pc {
+    display: none;
+  }
+}
+/* Tablet and Mobile */
+@media (max-width: 991.92px) {
+  .show-on-pc {
+    display: none;
+  }
+  .navbar {
+    border-bottom: 1px solid #d6d3e2;
+    grid-template-columns: repeat(2, auto);
+  }
+  .header__group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .menu {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #5d3bee;
+    border-radius: 50%;
+  }
+}
+/* Tablet */
+@media (max-width: 991.92px) and (min-width: 576px) {
+}
+/* Mobile */
+@media (max-width: 575.98px) {
+}

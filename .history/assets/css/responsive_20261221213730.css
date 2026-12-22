@@ -1,0 +1,21 @@
+/* Desktop */
+@media (min-width: 992px) {
+  .hide-on-pc {
+    display: none;
+  }
+}
+/* Tablet and Mobile */
+@media (max-width: 991.92px) {
+  .hide-on-mobile {
+    display: none;
+  }
+  .navbar {
+    border-bottom: 1px solid #d6d3e2;
+  }
+}
+/* Tablet */
+@media (max-width: 991.92px) and (min-width: 576px) {
+}
+/* Mobile */
+@media (max-width: 575.98px) {
+}

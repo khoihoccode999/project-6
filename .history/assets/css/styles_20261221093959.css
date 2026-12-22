@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family:
+    DM Sans,
+    sans-serif,
+    system-ui;
+  cursor: default;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/* Header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgb(255, 255, 255);
+}
+.navbar {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-between;
+  align-items: center;
+}
+.header__email {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.header__email span {
+  font-weight: 500;
+  font-size: 22px;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+.header__img {
+  max-width: 100px;
+  width: 100%;
+}
+.header__list {
+  display: flex;
+  gap: 43px;
+}
+.header__item a {
+  font-size: 18px;
+  color: #51586a;
+  white-space: nowrap;
+}
+.title {
+  font-weight: 500;
+  font-size: 56px;
+  line-height: 66px;
+  letter-spacing: -4%;
+}
+.desc {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 30px;
+}
+.btn {
+  width: 170px;
+  height: 62px;
+  background: #5d3bee;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 30px;
+  color: #fdfdfd;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+/* ------ Hero ------ */
+.hero {
+  margin-top: 40px;
+}
+.hero .container {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  column-gap: 156px;
+  overflow: hidden;
+}
+.hero__image {
+  position: relative;
+  width: 514px;
+}
+
+.hero__img {
+  position: relative;
+  z-index: 1;
+  max-width: 514px;
+  width: 100%;
+  bottom: 0;
+}
+.hero__deco {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+}
+.hero__content {
+  margin-top: 137px;
+}
+.hero__title {
+  width: 100%;
+  max-width: 500px;
+  font-size: 80px;
+  line-height: 76px;
+}
+.hero__desc {
+  margin-top: 20px;
+  width: 100%;
+  max-width: 370px;
+}
+.hero__group {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 50px;
+}
+.hero__btn {
+  background: transparent;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 30px;
+  text-decoration: underline;
+  color: #080415;
+}
+.hero__follow {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 104px;
+}
+.hero__follow--title {
+  font-weight: 500;
+  color: #51586a;
+}
+.hero__list {
+  display: flex;
+  gap: 20px;
+}
+.hero__item {
+  width: 40px;
+  height: 40px;
+}
+.hero__shape {
+  position: absolute;
+  width: 341px;
+  right: -40px;
+  bottom: 0;
+}
+/* ------- Design ------- */
+.design {
+  margin-top: 98px;
+}
+.design__meet {
+  display: flex;
+}
+.design__title {
+  position: relative;
+  max-width: 253px;
+  width: 100%;
+  font-size: 42px;
+  line-height: 50px;
+}
+.design__title::before {
+  position: absolute;
+  content: "";
+  display: block;
+  border: 2px solid #5d3bee;
+}

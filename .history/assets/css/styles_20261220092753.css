@@ -1,0 +1,14 @@
+* {
+  box-sizing: border-box;
+}
+/* Header */
+.navbar {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  align-items: center;
+}
+.header__email {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
